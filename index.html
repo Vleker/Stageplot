@@ -1,40 +1,204 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>StagePlot by ClearmindCo</title>
-  <meta name="description" content="StagePlot — input lists, stage plots and tech riders for live shows. By ClearmindCo.">
-  <style>
-    :root { --bg:#ffffff; --text:#1c1c1e; --muted:#5a5a60; --accent:#b07a12; --rule:#e6e6e9; }
-    @media (prefers-color-scheme: dark) {
-      :root { --bg:#0f0f11; --text:#f2f2f4; --muted:#a4a4ab; --accent:#e8a838; --rule:#2a2a2e; }
-    }
-    * { box-sizing: border-box; }
-    body { margin:0; background:var(--bg); color:var(--text);
-      font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Arial, sans-serif;
-      font-size:16px; line-height:1.65; }
-    main { max-width:720px; margin:0 auto; padding:64px 20px; }
-    .brand { color:var(--accent); font-weight:700; letter-spacing:0.08em; text-transform:uppercase; font-size:13px; margin:0 0 8px; }
-    h1 { font-size:32px; line-height:1.2; margin:0 0 12px; }
-    p { margin:0 0 16px; color:var(--muted); }
-    ul { list-style:none; padding:0; margin:32px 0 0; border-top:1px solid var(--rule); }
-    li { border-bottom:1px solid var(--rule); }
-    a { color:var(--accent); display:block; padding:14px 0; font-weight:600; text-decoration:none; }
-    footer { margin-top:48px; color:var(--muted); font-size:14px; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StagePlot: input lists, stage plots and tech riders</title>
+<meta name="description" content="Build input lists, output lists and stage plots on your phone, and send the venue a clean PDF, CSV or tech rider. Made for bands, FOH engineers and monitor techs.">
+<meta property="og:title" content="StagePlot: input lists, stage plots and tech riders">
+<meta property="og:description" content="Build input lists, output lists and stage plots on your phone, and send the venue a clean PDF, CSV or tech rider.">
+<meta property="og:image" content="assets/rider-stage-plot.png">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@700&amp;family=Inter:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#fff}
+a{color:#000}a:hover{color:#333}
+.sp{font-family:Inter,system-ui,sans-serif;letter-spacing:0.06em}
+.sp h1{font-family:Antonio,'Arial Narrow',sans-serif;letter-spacing:0}
+.sp summary{list-style:none}.sp summary::-webkit-details-marker{display:none}
+</style>
 </head>
 <body>
-<main>
-  <p class="brand">ClearmindCo</p>
-  <h1>StagePlot</h1>
-  <p>Input lists, stage plots and tech riders for live shows.</p>
-  <ul>
-    <li><a href="privacy.html">Privacy Policy</a></li>
-    <li><a href="terms.html">Terms of Use</a></li>
-    <li><a href="mailto:ClearmindCo@proton.me">Contact: ClearmindCo@proton.me</a></li>
-  </ul>
-  <footer>ClearmindCo &middot; Deurningerstraat 136-23, 7522 CG Enschede, the Netherlands &middot; KVK 92510507</footer>
-</main>
+<div class="sp" style="background: #FFFFFF; color: #000000; min-height: 100vh">
+
+<header style="border-bottom: 1px solid #D9D9D9">
+  <div style="max-width: 1200px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+    <a href="#top" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #000000">
+      <img src="assets/stageplot-icon.png" alt="" style="width: 40px; height: 40px; border-radius: 10px">
+      <span style="font-weight: 700; font-size: 18px">StagePlot</span>
+    </a>
+    <nav style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 14px"><a href="#features" style="color: rgb(0, 0, 0); text-decoration: none">Features</a>
+      <a href="#output" style="color: rgb(0, 0, 0); text-decoration: none">Example</a>
+      <a href="#pricing" style="color: rgb(0, 0, 0); text-decoration: none">Pricing</a>
+      <a href="https://play.google.com/store/apps/details?id=app.rork.stage_input_planner&amp;utm_source=emea_Med" style="background: rgb(0, 0, 0); color: rgb(255, 255, 255); text-decoration: none; font-weight: 700; font-size: 12px; text-transform: uppercase; padding: 14px 22px; border-radius: 40px">Get the app</a>
+    </nav>
+  </div>
+</header>
+
+<section id="top" style="max-width: 1200px; margin: 0 auto; padding: 80px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 64px">
+  <div style="flex: 1 1 520px; min-width: 0">
+    <h1 style="margin: 0; font-size: clamp(56px, 11vw, 112px); line-height: 0.9; font-weight: 700; text-transform: uppercase">Input list.<br>Stage plot.<br>Tech Rider.</h1>
+    <p style="margin: 36px 0 0; font-size: 18px; line-height: 1.5; color: #333333; max-width: 500px">Quickly build and edit input lists, output lists and stage plots on your phone. Sends the venue a clean PDF, .CSV or tech rider. Made for bands, FOH engineers and monitor techs.</p>
+    <div style="margin-top: 36px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center">
+      <a href="https://play.google.com/store/apps/details?id=app.rork.stage_input_planner&amp;utm_source=emea_Med" aria-label="Get it on Google Play" style="display: inline-block; line-height: 0"><img src="assets/google-play-badge.png" alt="Get it on Google Play" style="height: 60px; width: auto"></a>
+      <a href="#features" style="display: inline-flex; align-items: center; color: #000000; text-decoration: none; font-weight: 700; font-size: 12px; text-transform: uppercase; padding: 14px 22px; border-radius: 40px; border: 1px solid #000000">See what it does</a>
+    </div>
+    <p style="margin: 20px 0 0; font-size: 14px; color: #595959">Free to start. One-time purchase for Pro. No subscriptions.</p>
+  </div>
+
+  <div style="flex: 0 1 340px; min-width: 280px; display: flex; justify-content: center">
+    <img src="assets/phone-input-list.png" alt="StagePlot on a phone: the input list for a bar gig, with drum, bass amp and amp modeler channels" style="width: 340px; max-width: 100%; height: auto; display: block">
+  </div>
+</section>
+
+<section id="features" style="background: #000000; color: #FFFFFF">
+  <div style="max-width: 1200px; margin: 0 auto; padding: 80px 24px">
+    <h2 style="margin: 0; font-size: 28px; line-height: 1.22; font-weight: 700; text-align: center">Features</h2>
+    
+    <div style="margin-top: 48px; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px">
+      <div style="background: #333333; border-radius: 8px; padding: 24px">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"></path></svg>
+        <h3 style="margin: 16px 0 0; font-size: 16px; font-weight: 700">Input and output lists</h3>
+        <p style="margin: 8px 0 0; font-size: 14px; line-height: 1.5; color: #D9D9D9">Stereo pairs, 48V, pads, stands and snake colours. Drag to reorder, bulk edit, and let channels renumber themselves.</p>
+      </div>
+      <div style="background: #333333; border-radius: 8px; padding: 24px">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect></svg>
+        <h3 style="margin: 16px 0 0; font-size: 16px; font-weight: 700">Stage plot</h3>
+        <p style="margin: 8px 0 0; font-size: 14px; line-height: 1.5; color: #D9D9D9">From drum kits and keyboards to microphones and monitors. Move, rotate, flip and resize, with snap to grid.</p>
+      </div>
+      <div style="background: #333333; border-radius: 8px; padding: 24px">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"></rect><circle cx="9" cy="10" r="2"></circle><path d="M21 16l-5-5-9 9"></path></svg>
+        <h3 style="margin: 16px 0 0; font-size: 16px; font-weight: 700">Custom images</h3>
+        <p style="margin: 8px 0 0; font-size: 14px; line-height: 1.5; color: #D9D9D9">Add custom photo's of your own gear to the stage plot.</p>
+      </div>
+      <div style="background: #333333; border-radius: 8px; padding: 24px">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3"></path></svg>
+        <h3 style="margin: 16px 0 0; font-size: 16px; font-weight: 700">Custom mic suggestions<span style="font-size: 10px; font-weight: 700; text-transform: uppercase; color: #000000; background: #FFFFFF; padding: 3px 8px; border-radius: 100px; vertical-align: middle; margin-left: 8px">Pro</span></h3>
+        <p style="margin: 8px 0 0; font-size: 14px; line-height: 1.5; color: #D9D9D9">Type “Kick In” and get your preferred mics suggested. Set your own picks per instrument in the Mic Locker.</p>
+      </div>
+      <div style="background: #333333; border-radius: 8px; padding: 24px">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path><path d="M14 3v6h6M8 13h8M8 17h5"></path></svg>
+        <h3 style="margin: 16px 0 0; font-size: 16px; font-weight: 700">Tech Rider Mode<span style="font-size: 10px; font-weight: 700; text-transform: uppercase; color: #000000; background: #FFFFFF; padding: 3px 8px; border-radius: 100px; vertical-align: middle; margin-left: 8px">Pro</span></h3>
+        <p style="margin: 8px 0 0; font-size: 14px; line-height: 1.5; color: #D9D9D9">One document with stage plot, lists and band contacts. Attach your own info and hospitality PDFs and they're merged in.</p>
+      </div>
+      <div style="background: #333333; border-radius: 8px; padding: 24px">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"></path><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg>
+        <h3 style="margin: 16px 0 0; font-size: 16px; font-weight: 700">Equipment list</h3>
+        <p style="margin: 8px 0 0; font-size: 14px; line-height: 1.5; color: #D9D9D9">Mics, DIs and stands are counted for you, so the venue knows exactly what to bring before load-in.</p>
+      </div>
+      <div style="background: #333333; border-radius: 8px; padding: 24px">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"></circle><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6M16 4.5a3.5 3.5 0 0 1 0 7M18.5 14c2 .7 3 2.8 3 6"></path></svg>
+        <h3 style="margin: 16px 0 0; font-size: 16px; font-weight: 700">Band presets</h3>
+        <p style="margin: 8px 0 0; font-size: 14px; line-height: 1.5; color: #D9D9D9">Save your line-up once, along with monitoring preferences and contacts information</p>
+      </div>
+      <div style="background: #333333; border-radius: 8px; padding: 24px">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"></path></svg>
+        <h3 style="margin: 16px 0 0; font-size: 16px; font-weight: 700">Export and share</h3>
+        <p style="margin: 8px 0 0; font-size: 14px; line-height: 1.5; color: #D9D9D9">Print-safe PDF for everyone. CSV for patch sheets and a .stageplot file to send the showfile to someone else.</p>
+      </div>
+    </div>
+    
+  </div>
+</section>
+
+<section id="output" style="background: #EEEEEE">
+  <div style="max-width: 1200px; margin: 0 auto; padding: 80px 24px">
+    <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 40px">
+      <div style="flex: 1 1 420px; min-width: 0">
+        <h2 style="margin: 0; font-size: 28px; line-height: 1.22; font-weight: 700">What the venue gets</h2>
+        <p style="margin: 8px 0 0; font-size: 16px; line-height: 1.5; color: #333333; max-width: 560px">One PDF with the stage plot, input list, output list and equipment list. This is a real export from the app.</p>
+      </div>
+      <a href="assets/StagePlot-sample-rider.pdf" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; color: #000000; text-decoration: none; font-weight: 700; font-size: 12px; text-transform: uppercase; padding: 14px 22px; border-radius: 40px; border: 1px solid #000000">Download sample PDF</a>
+    </div>
+    <div style="margin-top: 40px; display: flex; flex-wrap: wrap; gap: 16px">
+      <a href="assets/StagePlot-sample-rider.pdf" target="_blank" rel="noopener" style="flex: 2 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 10px; background: #FFFFFF; border: 1px solid #D9D9D9; border-radius: 8px; padding: 16px; text-decoration: none; color: #000000">
+        <img loading="lazy" src="assets/rider-stage-plot.png" alt="Exported stage plot for a five-piece band: drums, bass, keys, lead vocal and guitar, with names and gear placed on stage" style="width: 100%; height: auto; display: block">
+        <span style="font-size: 12px; font-weight: 700; text-transform: uppercase">Stage plot</span>
+      </a>
+      <div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 16px">
+      <a href="assets/StagePlot-sample-rider.pdf" target="_blank" rel="noopener" style="display: flex; flex-direction: column; gap: 10px; background: #FFFFFF; border: 1px solid #D9D9D9; border-radius: 8px; padding: 12px; text-decoration: none; color: #000000">
+        <img loading="lazy" src="assets/rider-input-list.png" alt="Exported input list with 20 channels, snake colours, mics, stands and 48V" style="width: 100%; height: 165px; object-fit: cover; object-position: left top; display: block">
+        <span style="font-size: 12px; font-weight: 700; text-transform: uppercase">Input list</span>
+      </a>
+      <a href="assets/StagePlot-sample-rider.pdf" target="_blank" rel="noopener" style="display: flex; flex-direction: column; gap: 10px; background: #FFFFFF; border: 1px solid #D9D9D9; border-radius: 8px; padding: 12px; text-decoration: none; color: #000000">
+        <img loading="lazy" src="assets/rider-output-list.png" alt="Exported output list with drum IEM and four wedges" style="width: 100%; height: 165px; object-fit: cover; object-position: left top; display: block">
+        <span style="font-size: 12px; font-weight: 700; text-transform: uppercase">Output list</span>
+      </a>
+      <a href="assets/StagePlot-sample-rider.pdf" target="_blank" rel="noopener" style="display: flex; flex-direction: column; gap: 10px; background: #FFFFFF; border: 1px solid #D9D9D9; border-radius: 8px; padding: 12px; text-decoration: none; color: #000000">
+        <img loading="lazy" src="assets/rider-equipment-list.png" alt="Exported equipment list counting 16 mics and DIs and 9 stands" style="width: 100%; height: 165px; object-fit: cover; object-position: left top; display: block">
+        <span style="font-size: 12px; font-weight: 700; text-transform: uppercase">Equipment list</span>
+      </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div style="max-width: 1200px; margin: 0 auto; padding: 80px 24px">
+    <h2 style="margin: 0; font-size: 28px; line-height: 1.22; font-weight: 700; text-align: center">Pay once. Use forever.</h2>
+    <p style="margin: 12px auto 0; font-size: 16px; line-height: 1.5; color: #333333; max-width: 520px; text-align: center"><span style="color: rgb(89, 89, 89); font-size: 14px; letter-spacing: 0.96px; text-align: start">Free to start. One-time purchase for Pro. No subscriptions.</span></p>
+    <div style="margin: 56px auto 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; max-width: 880px">
+      <div style="background: #EEEEEE; border-radius: 8px; padding: 32px">
+        <h3 style="margin: 0; font-size: 18px; font-weight: 700; text-transform: uppercase">Free</h3>
+        <p style="margin: 12px 0 0; font-size: 40px; font-weight: 700">€0</p>
+        <ul style="margin: 24px 0 0; padding: 0 0 0 18px; font-size: 15px; line-height: 2; color: #333333">
+          <li>1 show with stage plot, input and output list</li>
+          <li>Up to 20 inputs and 10 outputs</li>
+          <li>1 custom band, input and output preset</li>
+          <li>Mic suggestions (view only)</li>
+          <li>Full show PDF export</li>
+        </ul>
+      </div>
+      <div style="background: #000000; color: #FFFFFF; border-radius: 8px; padding: 32px">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+          <h3 style="margin: 0; font-size: 18px; font-weight: 700; text-transform: uppercase">Pro</h3>
+          <span style="font-size: 12px; font-weight: 700; text-transform: uppercase; color: #000000; background: #FFFFFF; padding: 6px 12px; border-radius: 100px">One-time</span>
+        </div>
+        <p style="margin: 12px 0 0; font-size: 40px; font-weight: 700">€14,99</p>
+        <ul style="margin: 24px 0 0; padding: 0 0 0 18px; font-size: 15px; line-height: 2; color: #D9D9D9">
+          <li>Unlimited shows, channels and presets</li>
+          <li>Add and edit mic suggestions</li>
+          <li>Export .CSV and .stageplot for sharing</li>
+          <li>Tech Rider Mode for exports</li>
+        </ul>
+        <a href="https://play.google.com/store/apps/details?id=app.rork.stage_input_planner&amp;utm_source=emea_Med" style="margin-top: 28px; display: block; text-align: center; background: #FFFFFF; color: #000000; text-decoration: none; font-weight: 700; font-size: 12px; text-transform: uppercase; padding: 15px; border-radius: 40px">Download and unlock in the app</a>
+      </div>
+    </div>
+    <div style="margin-top: 40px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center">
+      <a href="https://play.google.com/store/apps/details?id=app.rork.stage_input_planner&amp;utm_source=emea_Med" aria-label="Get it on Google Play" style="display: inline-block; line-height: 0"><img src="assets/google-play-badge.png" alt="Get it on Google Play" style="height: 56px; width: auto"></a>
+      <p style="margin: 0; font-size: 14px; color: #595959">Android only. iOS is planned for the future. PDF opens on any device, so the venue never needs the app.</p>
+    </div>
+  </div>
+</section>
+
+<section id="ios" style="background: #000000; color: #FFFFFF">
+  <div style="max-width: 640px; margin: 0 auto; padding: 80px 24px; display: flex; flex-direction: column; align-items: center; text-align: center">
+    
+    <h2 style="margin: 28px 0 0; font-size: 28px; line-height: 1.22; font-weight: 700">StagePlot for IOS&nbsp;</h2>
+    <p style="margin: 12px 0 0; font-size: 16px; line-height: 1.5; color: #D9D9D9">Leave your email and you'll get notified when it launches on the App Store. No spam, one email at launch.</p>
+    <div style="margin-top: 32px; width: 100%">
+      <script async src="https://eocampaign1.com/form/eb346e86-f8bd-11f1-84c8-97f194508814.js" data-form="eb346e86-f8bd-11f1-84c8-97f194508814"></script>
+    </div>
+  </div>
+</section>
+
+<footer style="border-top: 1px solid #D9D9D9">
+  <div style="max-width: 1200px; margin: 0 auto; padding: 32px 24px 40px; display: flex; flex-wrap: wrap; gap: 16px 40px; justify-content: space-between; font-size: 12px; color: #595959; line-height: 1.7">
+    <div>
+      <div style="color: #000000; font-weight: 700">StagePlot by ClearmindCo</div>
+      <div>Enschede, Netherlands</div>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+      <a href="privacy.html" style="color: #000000">Privacy policy</a>
+      <a href="terms.html" style="color: #000000">Terms</a>
+      <a href="mailto:ClearmindCo@proton.me" style="color: #000000">ClearmindCo@proton.me</a>
+    </div>
+  </div>
+</footer>
+
+</div>
 </body>
 </html>
