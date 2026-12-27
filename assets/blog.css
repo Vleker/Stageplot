@@ -1,0 +1,62 @@
+/* Shared styles for the blog pages. Matches the homepage: black on white, Inter with open tracking, pill buttons. */
+body{margin:0;background:#fff;color:#000;font-family:Inter,system-ui,sans-serif;letter-spacing:0.06em}
+a{color:#000}a:hover{color:#333}
+img{max-width:100%;height:auto}
+
+.site-header{border-bottom:1px solid #D9D9D9}
+.site-header .wrap{max-width:1200px;margin:0 auto;padding:20px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#000}
+.brand img{width:40px;height:40px;border-radius:10px}
+.brand span{font-weight:700;font-size:18px}
+.site-nav{display:flex;flex-wrap:wrap;align-items:center;gap:28px;font-size:14px}
+.site-nav a{text-decoration:none}
+.site-nav a[aria-current="page"]{font-weight:700}
+.pill{display:inline-block;background:#000;color:#fff !important;text-decoration:none;font-weight:700;font-size:12px;text-transform:uppercase;padding:14px 22px;border-radius:40px}
+.pill:hover{background:#333}
+.pill-outline{display:inline-block;color:#000;text-decoration:none;font-weight:700;font-size:12px;text-transform:uppercase;padding:14px 22px;border-radius:40px;border:1px solid #000}
+
+.display{font-family:Antonio,'Arial Narrow',sans-serif;letter-spacing:0;text-transform:uppercase;font-weight:700;line-height:0.9;margin:0}
+
+/* Blog index */
+.blog-hero{max-width:1200px;margin:0 auto;padding:72px 24px 40px}
+.blog-hero .display{font-size:clamp(56px,11vw,112px)}
+.blog-hero p{margin:24px 0 0;font-size:18px;line-height:1.5;color:#333;max-width:560px}
+.post-list{max-width:1200px;margin:0 auto;padding:0 24px 96px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.post-card{display:flex;flex-direction:column;gap:12px;background:#EEEEEE;border-radius:8px;padding:28px;text-decoration:none;color:#000}
+.post-card:hover{background:#E4E4E4}
+.post-card .meta{font-size:12px;color:#595959;text-transform:uppercase}
+.post-card h2{margin:0;font-size:22px;line-height:1.25}
+.post-card p{margin:0;font-size:15px;line-height:1.5;color:#333}
+.post-card .more{margin-top:auto;font-size:12px;font-weight:700;text-transform:uppercase}
+
+/* Article */
+.article{max-width:720px;margin:0 auto;padding:64px 24px 40px}
+.article .back{font-size:12px;font-weight:700;text-transform:uppercase;text-decoration:none}
+.article .meta{margin:32px 0 0;font-size:12px;color:#595959;text-transform:uppercase}
+.article h1{margin:12px 0 0;font-size:clamp(32px,5vw,44px);line-height:1.15;font-weight:700;letter-spacing:0.01em}
+.article .lede{margin:20px 0 0;font-size:19px;line-height:1.55;color:#333}
+.article h2{margin:48px 0 0;font-size:24px;line-height:1.25}
+.article h3{margin:32px 0 0;font-size:18px}
+.article p,.article li{font-size:17px;line-height:1.7;color:#222}
+.article p{margin:16px 0 0}
+.article ul,.article ol{margin:16px 0 0;padding-left:22px}
+.article li{margin:6px 0}
+.article figure{margin:32px 0 0}
+.article figure img{border:1px solid #D9D9D9;border-radius:8px;display:block}
+.article figcaption{margin-top:10px;font-size:13px;color:#595959}
+.table-wrap{margin:24px 0 0;overflow-x:auto;border:1px solid #D9D9D9;border-radius:8px}
+.article table{border-collapse:collapse;width:100%;font-size:14px;letter-spacing:0.03em}
+.article th,.article td{text-align:left;padding:10px 12px;border-bottom:1px solid #D9D9D9;white-space:nowrap}
+.article th{background:#EEEEEE;font-weight:700}
+.article tr:last-child td{border-bottom:0}
+
+.cta{max-width:720px;margin:24px auto 96px;padding:0 24px}
+.cta .box{background:#000;color:#fff;border-radius:8px;padding:32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+.cta h2{margin:0;font-size:22px;line-height:1.25}
+.cta p{margin:6px 0 0;font-size:15px;color:#D9D9D9}
+.cta img{height:52px;width:auto;display:block}
+
+.site-footer{border-top:1px solid #D9D9D9}
+.site-footer .wrap{max-width:1200px;margin:0 auto;padding:32px 24px 40px;display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;font-size:12px;color:#595959;line-height:1.7}
+.site-footer strong{color:#000}
+.site-footer .links{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}
